@@ -1,23 +1,11 @@
 # Daily dose of flowers
 
-A responsive digital bouquet creator with a vintage botanical layout and photorealistic flower photography.
+A responsive, single-page digital flower website. Visitors can choose from 20 watercolor botanical flower illustrations, customize a bouquet, write a personal note, preview it, and share it with a link.
 
-## Run locally
-Open `index.html` in a modern browser. For best results, serve this folder with a local static server (for example, VS Code Live Server).
+## Flower collection
+Daisy, Rose, Tulip, Sunflower, Lily, Peony, Carnation, Chrysanthemum, Hydrangea, Orchid, Iris, Poppy, Lavender, Marigold, Camellia, Magnolia, Zinnia, Anemone, Daffodil, and Cosmos.
 
-## Included
-- Photographic flower choices: daisy, rose, tulip, sunflower, lily, and peony.
-- Flower colour selection and three bouquet sizes.
-- Wrapping paper, ribbon, and extra-detail choices.
-- Personalized letter with recipient, message, sender, and paper style.
-- Bouquet preview and shareable URL.
-- Recipient view for a shared bouquet.
-- Daily flower feature that rotates by calendar day.
-- Responsive layout for phones and desktop.
+## Hosting
+This is a static website. Upload `index.html` and `README.md` to the root of the GitHub repository connected to Vercel. Vercel should deploy the committed update automatically.
 
-## Notes and limitations
-- Flower photos are loaded from Unsplash over the internet and require an internet connection.
-- Sharing is currently stateless: bouquet details are encoded in the URL fragment. No account or database is required, but links can be long.
-- Anyone with the link can view the bouquet and message. The content is not stored in a public gallery or server database.
-- For production, add a database-backed short-link service, abuse reporting, rate limiting, a privacy notice, and a content-removal process.
-- Deploy the folder to a static host such as Vercel or Netlify to make it publicly accessible.
+The 20 watercolor flower illustrations are embedded in `index.html` as transparent cutouts, so no separate image folder is required. The bouquet preview layers the selected flower artwork over illustrated stems and wrapping, and the daily featured flower uses a fallback image if a browser cannot load the selected illustration. Google Fonts are loaded online; the website otherwise runs as a static page.
